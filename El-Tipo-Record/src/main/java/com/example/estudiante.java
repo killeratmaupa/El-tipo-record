@@ -18,6 +18,18 @@
  *en pprincipio para nada pero si uktilizas elpatron builder del LOmbok te facilita la creacion o instaancion*/
 package com.example;
 
-public record estudiante() {
+import java.math.BigDecimal;
+
+public record Estudiante(String nombre,
+		String apellido1,
+		String apellido2,
+		Genero genero,
+		int totalAsignaturas,
+		LocalDate fechaAlta,
+		LocalDate fechaNacimiento,
+		Facultad facultad,
+		BigDecimal beca)
+		
+	 {
 
 }

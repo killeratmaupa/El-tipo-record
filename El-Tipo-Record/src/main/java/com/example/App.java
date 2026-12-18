@@ -1,10 +1,16 @@
-package com.example;
+import java.math.BigDecimal;
 
-/**
- * Hello world!
- */
-public class App {
-    public static void main(String[] args) {
-        System.out.println("Hello World!");
-    }
+void main() {
+	/* ejemplo del tipo Bit decimal, especialmente creado para alamcenar
+	 * curency (moneda)*/
+	BigDecimal salario;
+	
+	salario = new BigDecimal(3500.45);
+		
+	
+	//creacion o instancicion de un objeto de tipo record Estudiente
+	// SIN el patron Builder de Lombok
+	
+	
+	
 }
