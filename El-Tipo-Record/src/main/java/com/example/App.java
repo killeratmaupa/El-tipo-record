@@ -7,7 +7,6 @@ void main() {
 	
 	salario = new BigDecimal(3500.45);
 		
-	
 	//creacion o instancicion de un objeto de tipo record Estudiente
 	// SIN el patron Builder de Lombok
 	
