@@ -1,10 +1,3 @@
-import java.math.BigDecimal;
-
-import com.example.Estudiante;
-import com.example.Facultad;
-import com.example.Genero;
-import com.example.LocalDate;
-
 void main() {
 	/* ejemplo del tipo Bit decimal, especialmente creado para alamcenar
 	 * curency (moneda)*/
